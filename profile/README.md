@@ -9,7 +9,7 @@
 
 ### ✨ New: localize from your coding agent
 
-The Transifex localization skills bring localization into your AI coding agent. Ask in plain words to *"localize this app"*, *"push the new strings"* or *"pull French"*, and the agent checks your locale files, links the repo to a Transifex project, and moves strings and translations both ways. It shows you a plan before making changes.
+Harvest context from your app so translators can see where strings appear and what constraints apply. From Claude Code, you can capture screenshots mapped to strings, add translator notes and character limits, check locale files, and sync source strings and translations with Transifex. The skills also guide you through connecting your Git repository (GitHub, GitLab, Bitbucket or Azure Repos) in Transifex, so translation pull requests can go through your existing CI/CD checks.
 
 <a href="https://github.com/xtm-group/xtm-skills"><img src="assets/plugin-button.svg" alt="Get the Transifex plugin" height="48"></a>
 
